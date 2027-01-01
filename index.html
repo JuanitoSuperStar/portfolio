@@ -3,16 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lucas · Full-stack developer</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Lucas Merida, full-stack developer. Explore my work with React, NestJS and REST APIs at Jalasoft and Jala University.">
+  <title>Lucas Merida · Full-stack developer</title>
+  <link rel="stylesheet" href="styles.css?v=3">
   <link rel="stylesheet" href="landscape.css">
-  <script src="portfolio.js?v=2" defer></script>
+  <script src="portfolio.js?v=3" defer></script>
 </head>
 <body>
   <header class="wrap">
-    <a class="logo" href="#"><b>&lt;/&gt;</b> Lucas</a>
+    <a class="logo" href="#"><b>&lt;/&gt;</b> Lucas Merida</a>
     <nav>
       <a href="#about" id="about-link">About me</a>
+      <a href="#contact" id="contact-link">Contact</a>
       <button id="language" lang="es" aria-label="Cambiar a español">ES</button>
       <button id="theme" aria-pressed="false">Night</button>
     </nav>
@@ -39,15 +41,90 @@
         <div class="wrap">
           <small id="role">Full-stack developer</small>
           <h1 id="greeting">Hi, I’m Lucas<span>.</span></h1>
-          <p id="bio">I build web applications, from the interface people use to the services and databases behind it.</p>
-          <a class="button" href="#about" id="intro-link">About me</a>
+          <p id="bio">I build React interfaces and REST APIs with TypeScript, Node.js and NestJS.</p>
+          <a class="button" href="#experience" id="intro-link">My experience</a>
         </div>
       </div>
     </section>
     <section id="about" class="wrap">
       <h2 id="about-title">About me</h2>
-      <p id="about-text">I’m a full-stack developer looking for new opportunities. I like working on the small details that make an app easier to use, from a clear form to a reliable save.</p>
+      <div class="columns">
+        <div class="details">
+          <p id="about-text">I enjoy following a feature from the first API contract to the last test in the browser. At Jalasoft, I worked on both sides of Loyalty Network, a platform where brands run campaigns and reward customers.</p>
+          <p id="languages">Spanish is my native language. I also work in English.</p>
+        </div>
+        <div class="stack">
+          <p><strong>Frontend</strong> React, Svelte, TypeScript, Tailwind CSS</p>
+          <p><strong>Backend</strong> Node.js, NestJS, Express, Java, Spring Boot, C#, ASP.NET, Python</p>
+          <p><strong id="data-title">Data</strong> PostgreSQL, MySQL, MongoDB, Redis</p>
+          <p><strong id="testing-title">Testing &amp; delivery</strong> Playwright, Jest, Vitest, Docker, GitLab CI/CD</p>
+        </div>
+      </div>
     </section>
+    <section id="experience" class="wrap">
+      <h2 id="experience-title">Experience</h2>
+      <article class="columns">
+        <div>
+          <small>2026 · Jalasoft</small>
+          <h3>Loyalty Network</h3>
+          <p id="job-title">Full-stack developer</p>
+        </div>
+        <div class="details">
+          <p id="job-feature">I led the removal of the option to earn rewards through invoices, coordinating changes across the backend, the brand console and automated tests.</p>
+          <p id="job-api">I built NestJS services, defined OpenAPI contracts, wrote PostgreSQL migrations and integrated Keycloak for authentication. I also built React screens localized for Bolivia.</p>
+          <p id="job-monitoring">I set up monitoring with OpenTelemetry and Grafana to bring metrics, logs and traces together using Prometheus, Loki and Tempo.</p>
+        </div>
+      </article>
+    </section>
+    <section id="projects" class="wrap">
+      <h2 id="projects-title">University projects</h2>
+      <div class="projects">
+        <article>
+          <small>2024–2025 · Jala University</small>
+          <h3>Qatu</h3>
+          <p class="tech">Svelte · ASP.NET · MongoDB</p>
+          <p id="qatu">I built the sign-in, shopping cart and checkout flows. I also configured Docker containers and automated deployment with GitLab CI/CD.</p>
+        </article>
+        <article>
+          <small>2025 · Jala University</small>
+          <h3>Paper-nginx</h3>
+          <p class="tech">C# · TypeScript · Express</p>
+          <p id="paper">Our team gradually moved authentication, document processing and notifications from a monolith to independent services. We used the Strangler Fig pattern to keep the existing system running during the migration.</p>
+        </article>
+        <article>
+          <small>2024 · Jala University</small>
+          <h3>UNO REST API</h3>
+          <p class="tech">Node.js · Express · MySQL</p>
+          <p id="uno">I designed the backend, implemented turn-based rules and exposed endpoints for players, matches and moves. I tested the rules with unit and functional tests.</p>
+        </article>
+        <article>
+          <small>2023–2024 · Jala University</small>
+          <h3>Crowdsourced Ideation</h3>
+          <p class="tech">Spring Boot · ASP.NET</p>
+          <p id="ideas">I built two APIs for ideas and users and connected them to an existing Java system. I wrote integration tests to verify that the services exchanged data consistently.</p>
+        </article>
+      </div>
+    </section>
+    <section id="education" class="wrap">
+      <h2 id="education-title">Education</h2>
+      <div class="columns">
+        <article>
+          <small>2023–2026</small>
+          <h3>Jala University</h3>
+          <p id="degree">Bachelor’s degree in Commercial Software Engineering</p>
+        </article>
+        <article>
+          <small id="studies">2022–Present</small>
+          <h3>Universidad Mayor de San Simón</h3>
+          <p id="systems">Systems Engineering</p>
+        </article>
+      </div>
+    </section>
+    <footer class="wrap" id="contact">
+      <h2 id="contact-title">Get in touch</h2>
+      <a href="mailto:lucas.merida@jala.edu">lucas.merida@jala.edu</a>
+      <a href="https://github.com/JuanitoSuperStar">GitHub ↗</a>
+    </footer>
   </main>
 </body>
 </html>
