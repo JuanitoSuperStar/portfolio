@@ -8,6 +8,17 @@
 
 .night .landscape { background-image: url("assets/cochabamba-night.png"); }
 
+/* Keep stars behind the introduction subtle without dimming the skyline. */
+@media (min-width: 881px) {
+  .night .landscape::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #191831c9 0%, #191831a6 38%, transparent 58%);
+    mask-image: linear-gradient(black 40%, transparent 76%);
+  }
+}
+
 /* Match the artwork dimensions so the cabin stays aligned with its cable. */
 .track {
   position: absolute;
@@ -18,7 +29,7 @@
   position: absolute;
   width: 4.2%;
   left: 76%;
-  top: 52.6%;
+  top: 53.8%;
   animation: ride 14s ease-in-out infinite alternate;
 }
 
@@ -26,7 +37,7 @@
   content: "";
   display: block;
   width: 9%;
-  height: 1.6vw;
+  height: 1.25vw;
   background: #362339;
   margin: auto;
 }
@@ -81,7 +92,7 @@
 .night .bird { display: none; }
 
 @keyframes ride {
-  to { left: 54%; top: 59.6%; }
+  to { left: 54%; top: 60.8%; }
 }
 
 @keyframes sway {
@@ -113,7 +124,10 @@
   font-size: 13px;
   padding: 7px 13px;
   border: 1px solid #fff5;
+  min-height: 38px;
 }
+
+#motion:focus-visible { outline-color: #fff6e6; }
 
 @media (max-width: 880px) {
   .landscape {
@@ -129,7 +143,7 @@
     aspect-ratio: 480 / 182;
   }
 
-  .car::before { height: 3vw; }
+  .car::before { height: 2.31vw; }
   .car div { border-width: .48vw; }
   #motion { bottom: 4%; font-size: 12px; padding: 5px 10px; }
 }

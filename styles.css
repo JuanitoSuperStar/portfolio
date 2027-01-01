@@ -1,4 +1,5 @@
 :root {
+  --header-height: 84px;
   --paper: #fff9ed;
   --ink: #2b2036;
   --accent: #a33425;
@@ -18,7 +19,7 @@
 
 body {
   margin: 0;
-  background: linear-gradient(var(--sky) 84px, var(--paper) 84px);
+  background: linear-gradient(var(--sky) var(--header-height), var(--paper) var(--header-height));
   color: var(--ink);
   font: 17px/1.55 Arial, sans-serif;
 }
@@ -45,6 +46,13 @@ button {
 
 a:hover, button:hover { color: var(--accent); }
 
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+#language { padding: 8px 4px; }
+
 header, nav {
   display: flex;
   align-items: center;
@@ -52,7 +60,7 @@ header, nav {
 }
 
 header {
-  height: 84px;
+  height: var(--header-height);
   justify-content: space-between;
   font-size: 15px;
 }
@@ -98,7 +106,7 @@ p { margin: 0; }
 
 .intro p {
   font-size: clamp(17px, 1.4vw, 21px);
-  max-width: 42%;
+  max-width: 46%;
 }
 
 .night .intro { text-shadow: 0 1px 4px #18132c; }
@@ -129,11 +137,11 @@ h2 {
 }
 
 @media (min-width: 1600px) {
-  .intro .wrap { padding-top: 8vw; }
+  .intro .wrap { padding-top: 6vw; }
 }
 
-@media (max-width: 1050px) {
-  .intro .wrap { padding-top: 15px; }
+@media (max-width: 1180px) {
+  .intro .wrap { padding-top: clamp(12px, 2vw, 24px); }
   .intro p { max-width: 48%; font-size: 16px; }
   .button { margin-top: 13px; }
   h1 { margin: 8px 0; }
@@ -148,7 +156,7 @@ h2 {
 }
 
 @media (max-width: 660px) {
-  header { height: 68px; }
+  :root { --header-height: 68px; }
   .logo { font-size: 20px; }
   #theme { font-size: 12px; padding: 5px 9px; }
   h1 { font-size: 11.5vw; }
@@ -157,5 +165,6 @@ h2 {
 
 @media (max-width: 410px) {
   header, nav { gap: 8px; }
+  header { flex-wrap: wrap; height: auto; min-height: var(--header-height); }
   .logo { font-size: 18px; }
 }
