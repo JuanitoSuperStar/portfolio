@@ -9,7 +9,7 @@ const spanish = {
   'about-link': 'Sobre mí',
   role: 'Desarrollador full stack',
   bio: 'Desarrollo aplicaciones web, desde la interfaz que usan las personas hasta los servicios y las bases de datos que la sostienen.',
-  'intro-link': 'Sobre mí ↓',
+  'intro-link': 'Sobre mí',
   'about-title': 'Sobre mí',
   'about-text': 'Soy desarrollador full stack y busco nuevas oportunidades. Me gusta cuidar los detalles que facilitan el uso de una aplicación, desde un formulario claro hasta el guardado de los datos.'
 };
@@ -25,11 +25,11 @@ function updateControls() {
   const isSpanish = page.lang === 'es';
   const night = page.classList.contains('night');
   theme.setAttribute('aria-pressed', night);
-  theme.textContent = night ? (isSpanish ? '☀ Día' : '☀ Day') : (isSpanish ? '☾ Noche' : '☾ Night');
+  theme.textContent = night ? (isSpanish ? 'Día' : 'Day') : (isSpanish ? 'Noche' : 'Night');
 
   landscape.classList.toggle('paused', !moving);
   landscape.classList.toggle('playing', moving);
-  motion.textContent = moving ? (isSpanish ? 'Ⅱ Pausar' : 'Ⅱ Pause') : (isSpanish ? '▶ Animar' : '▶ Play');
+  motion.textContent = moving ? (isSpanish ? 'Pausar' : 'Pause') : (isSpanish ? 'Animar' : 'Play');
 }
 
 language.addEventListener('click', () => {

@@ -118,13 +118,9 @@
   right: 6%;
   bottom: 5%;
   z-index: 1;
-  background: #20182ce6;
+  --surface: #20182c;
   color: #fff6e6;
-  border-radius: 20px;
-  font-size: 13px;
-  padding: 7px 13px;
-  border: 1px solid #fff5;
-  min-height: 38px;
+  --edge: #fff6e6;
 }
 
 #motion:focus-visible { outline-color: #fff6e6; }
@@ -145,7 +141,7 @@
 
   .car::before { height: 2.31vw; }
   .car div { border-width: .48vw; }
-  #motion { bottom: 4%; font-size: 12px; padding: 5px 10px; }
+  #motion { bottom: 6%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
