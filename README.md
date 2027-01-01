@@ -1,34 +1,57 @@
-# Lucas · Full-stack developer portfolio
+# Lucas Merida · Full-stack developer
 
-A bilingual portfolio template built around an animated pixel-art view of Cochabamba, Bolivia. English is the default language. The navigation switches between English and Spanish, while the landscape supports day and night scenes and a pause control.
+[View the live portfolio](https://juanitosuperstar.github.io/portfolio/) · [Development plan](docs/PLAN.md)
+
+My portfolio introduces my work on Loyalty Network at Jalasoft and four university projects. The animated landscape depicts Cochabamba, Bolivia, with the Cristo de la Concordia and a cable car crossing the valley.
+
+## Explore the site
+
+- **ES / EN** switches between Spanish and English without resetting the scene.
+- **Night / Day** changes the skyline and color palette. Birds fly during the day.
+- **Pause / Play** controls the cable car, clouds and birds together. The scene starts paused when the browser requests reduced motion.
 
 ## Run locally
 
-Open index.html in a browser, or run the following from the repository root.
+The site uses HTML, CSS and vanilla JavaScript. To preview it with Python 3, run these commands from a terminal.
 
 ~~~sh
+git clone https://github.com/JuanitoSuperStar/portfolio.git
+cd portfolio
 python3 -m http.server 8081 --bind 127.0.0.1
 ~~~
 
-Visit http://127.0.0.1:8081. The site uses plain HTML, CSS and JavaScript with local assets. There is no build step.
+Open [localhost on port 8081](http://127.0.0.1:8081/). Press Ctrl+C to stop the server. There are no packages to install or build steps to run.
 
-## Customize
+## Repository layout
 
-- index.html contains the English introduction, About section and scene elements.
-- portfolio.js contains Spanish copy and the language, theme and motion controls.
-- styles.css controls typography, colors and responsive page layout.
-- landscape.css controls the cable car, clouds and birds. The track uses the same proportions as the background.
-- assets/ contains two 480 × 182 pixel backgrounds and the cloud and bird sprites.
+~~~text
+portfolio/
+├── index.html          English content, navigation and contact links
+├── css/
+│   ├── styles.css      Layout, themes and controls
+│   └── landscape.css   Scene positioning and animation
+├── js/
+│   └── portfolio.js    Spanish translations and interactive controls
+├── assets/
+│   ├── icons/          Six pixel-art control icons
+│   └── scene/          Day and night backgrounds, clouds and birds
+├── docs/
+│   └── PLAN.md         Roadmap, release checks and recovery
+└── README.md
+~~~
 
-When replacing the artwork, keep the canvas dimensions and cable alignment or adjust the track and ride keyframes together. The initial presentation copy is editable template text.
+## Update the content
 
-## Check before publishing
+Edit the English copy in index.html. For translated text, use the element's ID as the matching key in the Spanish dictionary in js/portfolio.js. The script reads the original English text on load. Keep translated elements text-only so switching languages preserves the layout.
 
-- Open the page on desktop and mobile. Verify the cable car follows the cable.
-- Switch languages and themes in both directions.
-- Pause and resume the scene. Check that reduced motion starts paused.
-- Verify the introduction and About copy in both languages.
+Contact links live in the footer of index.html. To update the artwork, keep the backgrounds at 480 × 182 pixels and align the cable with the start and end positions of the ride animation in css/landscape.css.
 
-## Next steps
+## Publish changes
 
-Add real project case studies and contact details once the content is ready. The current template is a static landing page.
+GitHub Pages serves the repository root on main. Keep paths relative so they resolve under /portfolio/. Before merging, check both languages, the day and night scenes, keyboard navigation and the contact links on mobile and desktop. With Node.js installed, run the optional syntax check.
+
+~~~sh
+node --check js/portfolio.js
+~~~
+
+After merging, check the [Pages deployment](https://github.com/JuanitoSuperStar/portfolio/actions) and open the [published site](https://juanitosuperstar.github.io/portfolio/) in a fresh browser window.
