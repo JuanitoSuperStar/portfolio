@@ -22,7 +22,7 @@
 - [x] Implement the animated landscape, bilingual controls and reduced-motion support.
 - [x] Replace the template with Lucas’s experience, skills and education.
 - [x] Publish the portfolio on GitHub Pages and verify the production assets.
-- [ ] Add a verified LinkedIn profile link to the contact section.
+- [x] Add the LinkedIn profile link to the contact section.
 - [ ] Add repository and demo links to projects when their public URLs are available.
 - [ ] Expand one project into a case study. Describe the problem, the technical decision, the contribution and the result. Include a screenshot with alternative text and translate the case study.
 - [ ] Introduce Cancha Libre when its independent demo or walkthrough is ready. Show how a cancellation moves the next player off the waiting list.
