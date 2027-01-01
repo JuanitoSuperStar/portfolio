@@ -2,11 +2,11 @@
   position: relative;
   aspect-ratio: 480 / 182;
   overflow: hidden;
-  background: url("assets/cochabamba-day.png") center / cover;
+  background: url("../assets/scene/cochabamba-day.png") center / cover;
   image-rendering: pixelated;
 }
 
-.night .landscape { background-image: url("assets/cochabamba-night.png"); }
+.night .landscape { background-image: url("../assets/scene/cochabamba-night.png"); }
 
 /* Keep stars behind the introduction subtle without dimming the skyline. */
 @media (min-width: 881px) {
@@ -66,7 +66,7 @@
 }
 
 .cloud {
-  background-image: url("assets/cloud.png");
+  background-image: url("../assets/scene/cloud.png");
   aspect-ratio: 6;
   animation: drift 55s ease-in-out infinite alternate;
 }
@@ -77,7 +77,7 @@
 }
 
 .bird {
-  background-image: url("assets/bird.png");
+  background-image: url("../assets/scene/bird.png");
   aspect-ratio: 9 / 5;
   width: 1.875%;
   animation: flight 18s ease-in-out infinite alternate;

@@ -68,13 +68,13 @@ header {
 .logo b { font-family: monospace; }
 
 #theme {
-  --icon: url("assets/moon.png");
+  --icon: url("../assets/icons/moon.png");
 }
 
-#language { --icon: url("assets/globe.png"); }
-.night #theme { --icon: url("assets/sun.png"); }
-#motion { --icon: url("assets/pause.png"); }
-.paused + #motion { --icon: url("assets/play.png"); }
+#language { --icon: url("../assets/icons/globe.png"); }
+.night #theme { --icon: url("../assets/icons/sun.png"); }
+#motion { --icon: url("../assets/icons/pause.png"); }
+.paused + #motion { --icon: url("../assets/icons/play.png"); }
 
 button, .button {
   --surface: var(--sky);
@@ -137,7 +137,7 @@ p { margin: 0; }
 .night .intro { text-shadow: 0 1px 4px #18132c; }
 
 .button {
-  --icon: url("assets/down.png");
+  --icon: url("../assets/icons/down.png");
   margin-top: 24px;
   --surface: var(--ink);
   color: var(--paper);
